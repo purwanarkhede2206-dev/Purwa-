@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marketting page</title>
+  <style>
+h1 {
+   text-align: ;
+   border: 3px solid  
+   background:  #75777d;
+   width: 2000px, height: 300px;
+   padding: 15px;
+}
+
+    #billBox{
+  width: 280px;
+  margin: 40px auto;
+  padding: 15px;
+
+  background: #fffdf5;
+  font-family: monospace;
+
+  border: 1px solid #000;
+  border-top: 4px dashed black;
+  border-bottom: 4px dashed black;
+  position: fixed;
+  left: 2px;
+  bottom: 20px;
+
+  box-shadow: 0 0 6px rgba(0,0,0,0.2);
+  text-align: left;
+}
+    body{
+     
+ /* Poster container */
+    .poster-container{
+      display: flex;
+      justify-content: center;
+      gap: 70px;
+      margin-top: 200px;
+      flex-wrap: wrap;
+    }
+
+    /* Poster card */
+    .poster-card{
+      background: white;
+      width: 250px;
+      padding: 10px;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .poster-card img{
+      width: 252px;
+      height: 250px;
+    }
+
+    .price{
+      color: green;
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    /* Buy Now button */
+    .buy-btn{
+      font-size: 16px;
+      background-color: black;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      border: none;
+    }
+
+    .buy-btn:hover{
+      background-color: white;
+      color: black;
+    }
+
+   /* Footer Styling */
+.footer{
+  background-color: #000;
+  color: #ccc;
+  padding: 40px 20px;
+  margin-top: 250px;
+}
+
+.footer-content{
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.footer h2{
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer p{
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer .email{
+  margin-top: 20px;
+  font-size: 15px;
+  color: #fff;
+}
+
+  </style>
+</head>
+
+<body>
+<!-- (banner image) -->
+  <a href="Login page.html">
+    <img src="POSTERVERSE.png" width="2000px" height="260px"
+     position: top;> <!--( 1535px 210px;) -->
+</a>
+ <!-- Posters Section -->
+  <div class="poster-container">
+
+    <!-- Poster 1 -->
+    <div class="poster-card">
+      <img src="Poster on wall.jpg">
+      <h2>Spider Fan Poster</h2>
+      <p class="price">₹299</p>
+      <button class="buy-btn" onclick="buyNow('Spiderman Fan Poster', 299)">Buy Now</button>
+    </div>
+
+    <!-- Poster 2 -->
+    <div class="poster-card">
+      <img src="Ferari.jpg">
+      <h2>F1 Poster</h2>
+      <p class="price">₹399</p>
+      <button class="buy-btn" onclick="buyNow('F1 Poster', 399)">Buy Now</button>
+    </div>
+
+    <!-- Poster 3 -->
+    <div class="poster-card">
+      <img src="Motivation.jpg">
+      <h2>Motivational Poster</h2>
+      <p class="price">₹499</p>
+      <button class="buy-btn" onclick="buyNow('Motivational Poster', 499)">Buy Now</button>
+    </div>
+   <!-- Poster 4 -->
+    <div class="poster-card">
+      <img src="Love.jpg">
+      <h2>Love Poster</h2>
+      <p class="price">₹499</p>
+      <button class="buy-btn" onclick="buyNow('Love Poster', 299)">Buy Now</button>
+    </div>
+    <!-- Poster 5 -->
+    <div class="poster-card">
+      <img src="Just a girl.jpg">
+      <h2>Just a girl🎀 Poster</h2>
+      <p class="price">₹499</p>
+      <button class="buy-btn" onclick="buyNow('Just a girl🎀 Poster', 499)">Buy Now</button>
+    </div>
+
+    <!-- Poster 6 -->
+    <div class="poster-card">
+      <img src="Weeknd.jpg">
+      <h2>Weeknd Album Poster</h2>
+      <p class="price">₹699</p>
+      <button class="buy-btn" onclick="buyNow('Weeknd Album Poster', 699)">Buy Now</button>
+    </div>
+    
+    <!-- Poster 7 -->
+    <div class="poster-card">
+      <img src="Daily life.jpg">
+      <h2>Life Poster</h2>
+      <p class="price">₹499</p>
+      <button class="buy-btn" onclick="buyNow('Life Poster', 499)">Buy Now</button>
+    </div>
+
+    <!-- Poster 8 -->
+    <div class="poster-card">
+      <img src="Music.jpg">
+      <h2>Music Poster</h2>
+      <p class="price">₹499</p>
+      <button class="buy-btn" onclick="buyNow('Music Poster', 499)">Buy Now</button>
+    </div>
+
+   <!-- Poster 9 -->
+    <div class="poster-card">
+      <img src="Billie.jpg">
+      <h2>Billie Eilish Poster</h2>
+      <p class="price">₹599</p>
+      <button class="buy-btn" onclick="buyNow('Billie Eilish Poster',799)">Buy Now</button>
+    </div>
+
+  <!-- Poster 10 -->
+    <div class="poster-card">
+      <img src="Drake.jpg">
+      <h2>Drake Poster</h2>
+      <p class="price">₹799</p>
+      <button class="buy-btn" onclick="buyNow('Drake Poster', 799)">Buy Now</button>
+    </div>
+
+  <!-- Poster 11 -->
+    <div class="poster-card">
+      <img src="Partynextdoor.jpg">
+      <h2>PARTYNEXTDOOR </h2>
+      <p class="price">₹799</p>
+      <button class="buy-btn" onclick="buyNow('PARTYNEXTDOOR Poster', 799)">Buy Now</button>
+    </div>
+
+  <!-- Poster 12 -->
+    <div class="poster-card">
+      <img src="Travis.jpg">
+      <h2>Travis Scott Album </h2>
+      <p class="price">₹799</p>
+      <button class="buy-btn" onclick="buyNow('Travis Scott Album Poster',799)">Buy Now</button>
+    </div>
+
+<!-- HTML -->
+<div id="billBox">
+  <h1>Bill Summary</h1>
+  <h3>Price: ₹<span id="price">0</span></h3>
+  <h3>GST (18%): ₹<span id="gst">0</span></h3>
+  <h3>Delivery charges: ₹<span id="delivery">50</span></h3>
+  <hr>
+  <h2>Total: ₹<span id="total">0</span></h2>
+</div>
+
+  </div>
+<!-- Javascript -->
+<!--bill box-->
+<script>
+function buyNow(name, price){
+
+  let gst = price * 0.18;
+  let delivery = 50;
+  let total = price + gst + delivery;
+
+  document.getElementById("price").innerText = price;
+  document.getElementById("gst").innerText = gst.toFixed(2);
+  document.getElementById("delivery").innerText = delivery;
+  document.getElementById("total").innerText = total.toFixed(2);
+}
+</script>
+<hr>
+
+<!-- Footer Section -->
+<div class="footer">
+  <div class="footer-content">
+
+    <h2>About Us</h2>
+    <p>
+     
+      We provide premium quality poster designs curated for art lovers.
+      Our goal is to bring creativity and inspiration to your space.
+    </p>
+
+    <p class="email">
+      📧 Email: support@posterverse.com <br>
+      📞Contact: 9876543210
+    </p>
+
+  </div>
+</div>
+
+
+</body>
+</html>
